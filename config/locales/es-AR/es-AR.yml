@@ -1,0 +1,174 @@
+es-AR:
+  date:
+    formats:
+      full_date: "%a, %d de %B de %Y"
+
+  periods:
+    "This month": "Este mes"
+    "This year": "Este año"
+    "Last month": "Mes pasado"
+    "Last year": "Año pasado"
+    "Last 7 days": "Últimos 7 días"
+    "Last 30 days": "Últimos 30 días"
+    "Last 3 months": "Últimos 3 meses"
+    "Last 6 months": "Últimos 6 meses"
+    "Last 12 months": "Últimos 12 meses"
+    "Last 24 months": "Últimos 24 meses"
+    "All": "Todo"
+
+  "Account created": "Cuenta creada"
+
+  "Account removed": "Cuenta eliminada"
+
+  "Account updated": "Cuenta actualizada"
+
+  "Accounts": "Cuentas"
+
+  "After creating an account, you will be able to start recording transactions": "Cuando crees una cuenta, vas a poder empezar a registrar tus movimientos."
+
+  "Are you sure you want to remove this account? This will also permanently remove all associated records": "¿Estás seguro de que querés eliminar esta cuenta? También se van a eliminar para siempre todos sus movimientos."
+
+  "Are you sure you want to remove this category? This will also permanently remove all associated records": "¿Estás seguro de que querés eliminar esta categoría? También se van a eliminar para siempre todos sus movimientos."
+
+  "Are you sure you want to remove this record?": >-
+    ¿Estás seguro de que querés eliminar este movimiento?
+
+  "Are you sure you want to remove this template?": >-
+    ¿Estás seguro de que querés eliminar esta plantilla?
+
+  "Are you sure you want to remove this transfer?": >-
+    ¿Estás seguro de que querés eliminar esta transferencia?
+
+  "Cancel": "Cancelar"
+
+  "Cashflow": "Flujo de caja"
+
+  "Categories": "Categorías"
+
+  "Category created": "Categoría creada"
+
+  "Category removed": "Categoría eliminada"
+
+  "Category updated": "Categoría actualizada"
+
+  "Choose a record type": "Elegí el tipo de movimiento"
+
+  "Choose the type of record you want to create": >-
+    Elegí el tipo de movimiento que querés crear.
+
+  "Create a new record": "Creá un nuevo movimiento"
+
+  "Create a new template": "Creá una nueva plantilla"
+
+  "Edit": "Editar"
+
+  "Edit account": "Editar cuenta"
+
+  "Edit category": "Editar categoría"
+
+  "Edit record": "Editar movimiento"
+
+  "Edit record data": "Editá los datos del movimiento"
+
+  "Edit template": "Editar plantilla"
+
+  "Edit template data": "Editá los datos de la plantilla"
+
+  "Edit transfer": "Editar transferencia"
+
+  "Edit transfer data": "Editá los datos de la transferencia"
+
+  "Edit your account information": "Editá los datos de la cuenta"
+
+  "Edit your category information": "Editá los datos de la categoría"
+
+  "Email address": "E-mail"
+
+  "Expense": "Gasto"
+
+  "Income": "Ingreso"
+
+  "Insights": "Análisis"
+
+  "Keep track of your account activity by adding transactions": "Seguí la actividad de tu cuenta cargando movimientos."
+
+  "Keep your records organized by creating custom categories that fit your needs": "Mantené tus movimientos ordenados creando categorías a tu medida."
+
+  "Keep your records organized with categories": >-
+    Mantené tus movimientos ordenados con categorías
+
+  "Log into your account": "Ingresá a tu cuenta"
+
+  "Move money between accounts": "Pasá plata entre tus cuentas"
+
+  "New account": "Nueva cuenta"
+
+  "New category": "Nueva categoría"
+
+  "New record": "Nuevo movimiento"
+
+  "New template": "Nueva plantilla"
+
+  "New transfer": "Nueva transferencia"
+
+  "Next": "Siguiente"
+
+  "No categories yet!": "¡Todavía no hay categorías!"
+
+  "No expenses for the chosen period": "No hay gastos en el período elegido"
+
+  "Password": "Contraseña"
+
+  "Previous": "Anterior"
+
+  "Record created": "Movimiento creado"
+
+  "Record removed": "Movimiento eliminado"
+
+  "Record updated": "Movimiento actualizado"
+
+  "Remove": "Eliminar"
+
+  "Set up a new account": "Creá una nueva cuenta"
+
+  "Set up a new category": "Creá una nueva categoría"
+
+  "Sign in": "Ingresar"
+
+  "Sign out": "Salir"
+
+  "Something’s not quite right": "Algo no anduvo bien"
+
+  "Spending breakdown": "Desglose de gastos"
+
+  "Template created": "Plantilla creada"
+
+  "Template removed": "Plantilla eliminada"
+
+  "Template updated": "Plantilla actualizada"
+
+  "Templates": "Plantillas"
+
+  "Templates help pre-fill common records info": >-
+    Las plantillas te ayudan a completar de antemano los datos de movimientos habituales
+
+  "This account doesn't have records yet": "Esta cuenta todavía no tiene movimientos"
+
+  "Transfer": "Transferencia"
+
+  "Transfer created": "Transferencia creada"
+
+  "Transfer removed": "Transferencia eliminada"
+
+  "Transfer updated": "Transferencia actualizada"
+
+  "Use templates to simplify the process of adding similar records": >-
+    Usá plantillas para cargar más rápido movimientos que se repiten
+
+  "View and manage your accounts": "Mirá y administrá tus cuentas"
+
+  "You don't have any accounts yet!": "¡Todavía no tenés ninguna cuenta!"
+
+  "You haven’t saved any templates": "Todavía no guardaste ninguna plantilla"
+
+  "Your finances overview": "Un resumen de tus finanzas"

@@ -18,7 +18,7 @@ PIKOIN_LANG=en bin/dev
 ```
 Default value: `pt-BR`.
 
-Available options: `en`, `pt-BR`.
+Available options: `en`, `pt-BR`, `es-AR`.
 
 
 #### Currency
