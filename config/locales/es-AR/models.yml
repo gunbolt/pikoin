@@ -1,0 +1,54 @@
+es-AR:
+  activerecord:
+    models:
+      account: &account "Cuenta"
+      category: &category "Categoría"
+      record: &record "Movimiento"
+      template: &template "Plantilla"
+      transfer: &transfer "Transferencia"
+
+    attributes:
+      account:
+        title: "Nombre"
+        color: "Color"
+        initial_amount_cents: "Saldo inicial"
+        archived: "Archivada"
+      category:
+        title: "Nombre"
+        color: "Color"
+
+      record:
+        account: *account
+        account_id: *account
+        category: *category
+        category_id: *category
+        transfer: *transfer
+        transfer_id: *transfer
+        group: "Tipo"
+        amount_cents: "Monto"
+        occurred_on: "Fecha"
+        note: "Nota"
+
+      template:
+        title: "Nombre"
+        account: *account
+        account_id: *account
+        category: *category
+        category_id: *category
+        group: "Tipo"
+        amount_cents: "Monto"
+        note: "Nota"
+
+      transfer:
+        from_account: &from_account "Cuenta de origen"
+        from_account_id: *from_account
+        to_account: &to_account "Cuenta de destino"
+        to_account_id: *to_account
+        amount_cents: "Monto"
+        occurred_on: "Fecha"
+        note: "Nota"
+
+    errors:
+      models:
+        transfer:
+          must_be_different_from_origin_account: "tiene que ser distinta de la cuenta de origen"

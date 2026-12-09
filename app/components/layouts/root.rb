@@ -8,7 +8,7 @@ module Components
       def view_template(&)
         doctype
 
-        html do
+        html(lang: I18n.locale) do
           head do
             title { "pikoin" }
 
